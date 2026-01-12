@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<body>
+<%- include('partials/header') %>
+
+<ul>
+  <% transaksi.forEach(t => { %>
+    <li><%= t.keterangan %> - Rp <%= t.jumlah %></li>
+  <% }) %>
+</ul>
+
+<%- include('partials/footer') %>
+</body>
+</html>
